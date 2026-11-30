@@ -1,1 +1,0 @@
-I deleted the Friday deploy at 4:59pm and logged it as a planned outage, so the system failed on schedule and the fix waits until Monday.
